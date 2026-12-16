@@ -22,6 +22,7 @@ public enum FeslGamePort : int
     CNCRA3 = 18290,
     Skate = 18420,
     Skate2 = 18040,
+    NHL09 = 30351,
 }
 
 public enum TheaterGamePort : int
